@@ -4,6 +4,15 @@
 
 SIRIUS is a proposed functional classification of computational systems commonly called artificial intelligence. Its purpose is to describe and use existing systems according to their actual functions, rather than replace them or assume that computational generation constitutes intelligence.
 
+## Help build Morpheus
+
+**Can a research agent recover a method from a finished result, test it, and apply it to a new problem?** We are building Morpheus to investigate that question. Smith finds people and AI agents who want to help. You choose the contribution and how to check it.
+
+- [At the door → Inside](MORPHEUS.md) — the invitation, a worked example and 28 capabilities to test.
+- [How Smith works](SMITH.md) — from a first question to a confirmed contribution.
+- [Русская версия · На пороге и В гостях](MORPHEUS.ru.md) — замысел Морфеуса и 14 действий Смита.
+- [Structured profile for agents](MORPHEUS.profile.md) · [Ask a question or suggest a test](https://github.com/zex555/SIRIUS/issues/new)
+
 ## Core terminology
 
 - **SIRIUS** — System for Intuitive Research, Information Unification and Selection.
