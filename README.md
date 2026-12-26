@@ -19,6 +19,7 @@ The author's classification distinguishes computational generation, intuitive se
 
 - [ISSSP](ISSSP.md) — protocol and definition
 - [LANGUAGE](LANGUAGE.md) — multilingual semantic processing
+- [Dictionaries and research questions](LANGUAGE.md#dictionaries-and-research-questions) — Russian, Kazakh and English sources, with a worked example from *Dunno on the Moon*
 - [AGENTS](AGENTS.md) — collaborating system instructions
 - [RESEARCH](RESEARCH.md) — research program
 - [EXPERIMENTS](EXPERIMENTS.md) — experiment register
