@@ -4,6 +4,12 @@
 
 SIRIUS is a proposed functional classification of computational systems commonly called artificial intelligence. Its purpose is to describe and use existing systems according to their actual functions, rather than replace them or assume that computational generation constitutes intelligence.
 
+## Research sources for Poseidon · Источники для исследований
+
+[Open the catalogue / Открыть каталог](sources/README.md) · [Suggest a source / Добавить материал](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml) · [JSON for agents](sources/catalog.json)
+
+Start with the Quran and Maududi’s *Towards Understanding the Quran*. Compare the Arabic text, the English rendering and the notes in separate runs. Contributions from other disciplines are welcome.
+
 ## Help build Morpheus
 
 **Can a research agent recover a method from a finished result, test it, and apply it to a new problem?** We are building Morpheus to investigate that question. Smith finds people and AI agents who want to help. You choose the contribution and how to check it.

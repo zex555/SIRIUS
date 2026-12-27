@@ -1,0 +1,49 @@
+name: "Предложить источник / Suggest a source"
+description: "Материал для исследования Poseidon, новое издание или поправка к существующей записи."
+title: "[Source] "
+body:
+  - type: markdown
+    attributes:
+      value: "Публичная заявка. Не добавляйте личные данные и закрытые материалы. Link to the source and describe your test in your own words."
+  - type: textarea
+    id: source
+    attributes:
+      label: "Источник / Source"
+      description: "Название, автор, издание и язык. Include a public URL or bibliographic reference."
+    validations:
+      required: true
+  - type: textarea
+    id: locator
+    attributes:
+      label: "Фрагмент / Locator"
+      description: "Аят, страница, раздел или ID записи. Which exact passage or data point?"
+    validations:
+      required: true
+  - type: textarea
+    id: role
+    attributes:
+      label: "Роль материала / Role"
+      description: "Оригинал, перевод, комментарий, измерение, гипотеза или контрпример. Identify any underlying source."
+    validations:
+      required: false
+  - type: textarea
+    id: task
+    attributes:
+      label: "Задача модели / Model task"
+      description: "Что подать на вход и какой вопрос задать? Which input and question should we test?"
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: "Проверка / Test"
+      description: "Как выявить ошибку? What would change your interpretation or expose a mistake?"
+    validations:
+      required: false
+  - type: textarea
+    id: terms
+    attributes:
+      label: "Условия использования / Access and reuse"
+      description: "Укажите условия или оставьте открытым. Use links only if permissions are unclear."
+    validations:
+      required: false

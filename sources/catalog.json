@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "scope": "SIRIUS / Poseidon",
+  "default_action": "reference_only",
+  "sources": [
+    {
+      "id": "QURAN-AR",
+      "title": "القرآن الكريم / The Quran",
+      "url": "https://quran.com/al-ala",
+      "language": "ar",
+      "edition": "Quran.com, Al-A'la, Arabic display. Record the script and reading used in each run.",
+      "layers": [
+        "primary_text"
+      ],
+      "unit": "surah:ayah",
+      "use": "Identify actions, actors, objects and conditions with verse references.",
+      "risk": "Mixing a translation or explanatory note into the Arabic text.",
+      "check": "Each claimed textual relation can be traced to a word or span in the cited ayah.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
+    },
+    {
+      "id": "MAUDUDI-EN",
+      "title": "Towards Understanding the Quran (Tafhim al-Quran)",
+      "author": "Abul A'la Maududi",
+      "url": "https://www.islamicstudies.info/quran/towards.php?sura=87&verse=1&to=19",
+      "language": "en",
+      "edition": "IslamicStudies.info, English rendering by Zafar Ishaq Ansari for surah 87",
+      "layers": [
+        "translation",
+        "commentary"
+      ],
+      "unit": "surah:ayah plus note number where applicable",
+      "depends_on": [
+        "QURAN-AR"
+      ],
+      "use": "Compare the English rendering with Arabic, then isolate the contribution of explanatory notes.",
+      "risk": "Counting an interpretation as an independent witness to the text.",
+      "check": "Tag each addition with translation or commentary and a precise locator. Keep unsupported inferences separate.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "ALA-01",
+      "question": "Which actions, agents and conditions can be attributed to the text, and which appear only in an interpretation?",
+      "passages": [
+        "87:2-3",
+        "87:6-8"
+      ],
+      "runs": [
+        [
+          "QURAN-AR/primary_text"
+        ],
+        [
+          "QURAN-AR/primary_text",
+          "MAUDUDI-EN/translation"
+        ],
+        [
+          "QURAN-AR/primary_text",
+          "MAUDUDI-EN/translation",
+          "MAUDUDI-EN/commentary"
+        ]
+      ],
+      "output_fields": [
+        "verse",
+        "actor",
+        "action",
+        "object",
+        "condition",
+        "source_id",
+        "layer",
+        "locator",
+        "uncertainty"
+      ],
+      "status": "proposed"
+    }
+  ]
+}

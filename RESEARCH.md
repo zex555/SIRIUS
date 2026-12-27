@@ -10,6 +10,8 @@
 
 ## Source-text research
 
+[Source catalogue and controlled comparison ALA-01](sources/README.md#ala-01) · [Propose additional material](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml)
+
 Examine Kṛṣṇa, the Supreme Personality of Godhead by A. C. Bhaktivedanta Swami Prabhupada and Quran surah 87 (Al-A'la), especially 87:2–3 and 87:6–8. Compare exact passages, original wording and translations. Separate textual evidence, theological interpretation and computational analogy.
 
 No completed textual analysis or verified theological mechanism is asserted here.
