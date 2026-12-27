@@ -65,6 +65,23 @@ verse | actor | action | object | condition | source_id | layer | locator | unce
 
 **For contributors.** Pick a dialogue you can consult. Report the edition, level, unit, page and exercise. Describe the situation, the decisive cue and how the expected response changes when that cue is removed. Keep the expected answer separate from the model input. Use your own examples for public submissions. [Propose a lesson or correct a course identification](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml).
 
+## MIND-01
+
+### Границы вычисления и природа понимания · Computation and understanding
+
+Роджер Пенроуз / Roger Penrose · Oxford University Press
+
+- **PENROSE-1989** · [The Emperor’s New Mind: Concerning Computers, Minds, and the Laws of Physics](https://doi.org/10.1093/oso/9780198519737.001.0001) — Which claims about computing and understanding does Penrose distinguish?
+- **PENROSE-1994** · [Shadows of the Mind: A Search for the Missing Science of Consciousness](https://search.worldcat.org/title/Shadows-of-the-mind-%3A-a-search-for-the-missing-science-of-consciousness/oclc/1422219589) — Which assumptions support the argument about mathematical understanding, and which can be challenged?
+
+**Сопоставление книг.** Выберите по одному фрагменту на одну тему из каждого издания. Укажите главу и страницу. Какие предпосылки сохранились, какие изменились и где начинается гипотеза автора? Отметьте возражение, которое могло бы изменить ваш вывод.
+
+**Предложенный опыт Poseidon.** Дайте модели ряд 1, 4, 9, 16. Сначала запросите прогноз и основание выбора. Затем попросите два правила, совпадающие на первых четырёх позициях и дающие разные пятые значения. Проверьте подстановкой. Какое дополнительное условие позволило бы выбрать правило?
+
+**Контроль для исследователя.** При нумерации с единицы правило `n²` даёт 25. Правило `n² + (n−1)(n−2)(n−3)(n−4)/24` даёт 26. Первые четыре значения совпадают. Требование постоянной второй разности выделяет первый вариант из этой пары. Контроль держите отдельно от входа модели.
+
+**Scope.** This is an original Poseidon exercise. Record the initial prediction, an alternative rule, the substitutions and the extra assumption used to choose. This tests how a system handles underdetermination. A pass or failure cannot settle Penrose’s hypothesis about conscious understanding.
+
 ## Contribute
 
 1. [Откройте форму / Open the form](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml). Укажите источник, точное место, задачу и проверку. A public link and your own explanation are enough. No code required.

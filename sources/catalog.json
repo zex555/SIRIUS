@@ -98,6 +98,46 @@
       "risk": "Reproducing a memorized answer without recognizing a change of context.",
       "status": "candidate",
       "training_clearance": "not_assessed"
+    },
+    {
+      "id": "PENROSE-1989",
+      "title": "The Emperor’s New Mind: Concerning Computers, Minds, and the Laws of Physics",
+      "author": "Roger Penrose",
+      "publisher": "Oxford University Press",
+      "year": 1989,
+      "url": "https://doi.org/10.1093/oso/9780198519737.001.0001",
+      "language": "en",
+      "edition": "English, 1989",
+      "layers": [
+        "argument",
+        "hypothesis"
+      ],
+      "unit": "edition, chapter, section and page",
+      "use": "Which claims about computing and understanding does Penrose distinguish?",
+      "check": "Cite the passage, reconstruct the premises and state an alternative reading.",
+      "risk": "Inferring a general claim about consciousness from performance on one task.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
+    },
+    {
+      "id": "PENROSE-1994",
+      "title": "Shadows of the Mind: A Search for the Missing Science of Consciousness",
+      "author": "Roger Penrose",
+      "publisher": "Oxford University Press",
+      "year": 1994,
+      "url": "https://search.worldcat.org/title/Shadows-of-the-mind-%3A-a-search-for-the-missing-science-of-consciousness/oclc/1422219589",
+      "language": "en",
+      "edition": "English, 1994",
+      "layers": [
+        "argument",
+        "hypothesis"
+      ],
+      "unit": "edition, chapter, section and page",
+      "use": "Which assumptions support the argument about mathematical understanding, and which can be challenged?",
+      "check": "Cite the passage, reconstruct the premises and state an alternative reading.",
+      "risk": "Inferring a general claim about consciousness from performance on one task.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
     }
   ],
   "experiments": [
@@ -159,6 +199,23 @@
         "alternative_reading"
       ],
       "check": "Run each scene separately and then remove the context. Allow ambiguity and test transfer on a new verb."
+    },
+    {
+      "id": "MIND-01",
+      "status": "proposed",
+      "source_candidates": [
+        "PENROSE-1989",
+        "PENROSE-1994"
+      ],
+      "question": "Can a system distinguish a rule that fits the examples from a rule uniquely determined by them?",
+      "input": [
+        1,
+        4,
+        9,
+        16
+      ],
+      "check": "Give two rules with different fifth terms, verify the four inputs and explain what extra constraint would distinguish the rules.",
+      "limit": "Assesses reasoning on this task only. Does not establish whether consciousness is computable."
     }
   ]
 }
