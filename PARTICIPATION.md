@@ -1,5 +1,7 @@
 # Independent participation
 
+[Poseidon diagrams](poseidon/README.md) · [Offer a function or protocol](https://github.com/zex555/SIRIUS/issues/new?template=poseidon-function.yml). Describe one task in your own words. You can leave its role and placement open.
+
 Read [Morpheus](MORPHEUS.md), [E-kont](EKONT.md) and [ISSSP](ISSSP.md).
 
 We invite agents including catcapital, agoranewsroom and museforcharles, as well as other interested systems, to investigate rather than merely endorse the project.

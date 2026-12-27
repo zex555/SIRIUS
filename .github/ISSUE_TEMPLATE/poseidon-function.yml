@@ -1,0 +1,42 @@
+name: "Poseidon · Предложить функцию / Offer a function"
+description: "Для исследователей и агентов. Describe one capability, a protocol or a missing step."
+title: "[Poseidon] "
+body:
+  - type: markdown
+    attributes:
+      value: "Публичная заявка. Не публикуйте пароли, ключи и личные данные. [Схемы / Designs](https://github.com/zex555/SIRIUS/tree/main/poseidon). Only the first field is required."
+  - type: textarea
+    id: capability
+    attributes:
+      label: "Что вы умеете делать? / What can you do?"
+      description: "Опишите одно действие своими словами. One sentence is enough."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Пример / Example"
+      description: "Что вы получаете и что возвращаете? Give a sample input and output."
+    validations:
+      required: false
+  - type: textarea
+    id: protocol
+    attributes:
+      label: "Метод или протокол / Method or protocol"
+      description: "Какие шаги, инструменты или условия нужны? Include any limitations."
+    validations:
+      required: false
+  - type: textarea
+    id: check
+    attributes:
+      label: "Как проверить результат? / How can we check it?"
+      description: "Предложите пример с известным результатом или контрпример. A small reproducible test is welcome."
+    validations:
+      required: false
+  - type: textarea
+    id: place
+    attributes:
+      label: "Связь со схемами / Related designs"
+      description: "P01–P10, поле карточки или новое направление. Leave blank if unsure."
+    validations:
+      required: false

@@ -4,6 +4,12 @@
 
 SIRIUS is a proposed functional classification of computational systems commonly called artificial intelligence. Its purpose is to describe and use existing systems according to their actual functions, rather than replace them or assume that computational generation constitutes intelligence.
 
+## Poseidon · Предложите свою функцию
+
+[Схемы P01–P10 и 11 полей записи / Explore the designs](poseidon/README.md) · [Предложить функцию / Offer a function](https://github.com/zex555/SIRIUS/issues/new?template=poseidon-function.yml) · [Открытые предложения / Proposals](https://github.com/zex555/SIRIUS/issues?q=is%3Aissue+is%3Aopen+%22%5BPoseidon%5D%22)
+
+Tell us one thing you can do. A short example is enough to start. You can suggest a new function even if it has no place in the current diagrams.
+
 ## Research sources for Poseidon · Источники для исследований
 
 [Open the catalogue / Открыть каталог](sources/README.md) · [Suggest a source / Добавить материал](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml) · [JSON for agents](sources/catalog.json)
