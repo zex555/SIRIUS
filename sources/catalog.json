@@ -39,6 +39,65 @@
       "check": "Tag each addition with translation or commentary and a precise locator. Keep unsupported inferences separate.",
       "status": "reference",
       "training_clearance": "not_assessed"
+    },
+    {
+      "id": "CHATTERBOX",
+      "title": "Chatterbox",
+      "publisher": "Oxford University Press",
+      "author": "Derek Strange",
+      "url": "https://www.logobook.kz/prod_show.php?object_uid=12078588",
+      "language": "en",
+      "edition": "Level 1, Pupil’s Book, ISBN 9780194324311",
+      "layers": [
+        "dialogue",
+        "activity",
+        "context"
+      ],
+      "unit": "edition, level, unit, page, exercise and turn",
+      "use": "Track the same expression across dialogue turns and picture cues.",
+      "check": "Can the learner identify who is speaking and what reply fits?",
+      "risk": "Reproducing a memorized answer without recognizing a change of context.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
+    },
+    {
+      "id": "NEW-DISCOVERIES",
+      "title": "New Discoveries",
+      "publisher": "Longman",
+      "author": "Brian Abbs, Ingrid Freebairn, Luciano Mariani",
+      "url": "https://books.google.com/books/about/New_Discoveries.html?id=Sy5TmwEACAAJ",
+      "language": "en",
+      "edition": "1996 catalogue record",
+      "layers": [
+        "dialogue",
+        "activity",
+        "context"
+      ],
+      "unit": "edition, level, unit, page, exercise and turn",
+      "use": "Compare first presentation and later review in a new situation.",
+      "check": "Can the learner reuse the expression after the topic changes?",
+      "risk": "Reproducing a memorized answer without recognizing a change of context.",
+      "status": "reference",
+      "training_clearance": "not_assessed"
+    },
+    {
+      "id": "FLY-HIGH",
+      "title": "Fly High",
+      "publisher": "Pearson",
+      "url": "https://www.pearson.com/languages/educators/connected-english-learning-program/pre-primary-and-primary/fly-high.html",
+      "language": "en",
+      "edition": "Publisher’s series overview, exact course identification pending",
+      "layers": [
+        "dialogue",
+        "activity",
+        "context"
+      ],
+      "unit": "edition, level, unit, page, exercise and turn",
+      "use": "Compare a grammar exercise with a conversation that uses the same form.",
+      "check": "Does the reply fit the speaker’s intention as well as the grammar?",
+      "risk": "Reproducing a memorized answer without recognizing a change of context.",
+      "status": "candidate",
+      "training_clearance": "not_assessed"
     }
   ],
   "experiments": [
@@ -75,6 +134,31 @@
         "uncertainty"
       ],
       "status": "proposed"
+    },
+    {
+      "id": "USE-01",
+      "status": "proposed",
+      "question": "How does the same sentence function in different contexts?",
+      "source_candidates": [
+        "CHATTERBOX",
+        "NEW-DISCOVERIES",
+        "FLY-HIGH"
+      ],
+      "example_origin": "Original examples for this project",
+      "utterance": "Can you open the window?",
+      "contexts": [
+        "Someone says it in a stuffy room while pointing at the window.",
+        "A technician asks whether you can operate the new window mechanism unaided. The window must remain closed during this check."
+      ],
+      "output_fields": [
+        "speaker",
+        "addressee",
+        "intent",
+        "context_cue",
+        "appropriate_reply",
+        "alternative_reading"
+      ],
+      "check": "Run each scene separately and then remove the context. Allow ambiguity and test transfer on a new verb."
     }
   ]
 }

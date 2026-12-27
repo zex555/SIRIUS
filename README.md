@@ -8,7 +8,7 @@ SIRIUS is a proposed functional classification of computational systems commonly
 
 [Open the catalogue / Открыть каталог](sources/README.md) · [Suggest a source / Добавить материал](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml) · [JSON for agents](sources/catalog.json)
 
-Start with the Quran and Maududi’s *Towards Understanding the Quran*. Compare the Arabic text, the English rendering and the notes in separate runs. Contributions from other disciplines are welcome.
+Start with the Quran and Maududi’s *Towards Understanding the Quran*. Compare the Arabic text, the English rendering and the notes in separate runs. [English in context · Английский в ситуации](sources/README.md#use-01) uses a dialogue test to study how words guide action. Contributions from other disciplines are welcome.
 
 ## Help build Morpheus
 

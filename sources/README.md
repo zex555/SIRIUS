@@ -39,6 +39,32 @@ verse | actor | action | object | condition | source_id | layer | locator | unce
 
 Неизвестное оставляйте открытым. Если цель — оценка модели, храните эталонный ответ отдельно от входных данных. Catalogue inclusion gives no automatic clearance for training, indexing or redistributing text. Record the applicable terms before copying material.
 
+## USE-01
+
+### Английский в ситуации · English in context
+
+**Вопрос исследования.** Что подсказывает собеседнику, какое действие от него ожидают? Для каждой серии ниже указан пример издания или страница издателя. Предложенные задания предстоит проверить по конкретным урокам.
+
+| ID | Курс / Course | Что исследовать / Research question |
+| --- | --- | --- |
+| CHATTERBOX | [Chatterbox](https://www.logobook.kz/prod_show.php?object_uid=12078588) · Oxford University Press, Derek Strange · Level 1, Pupil’s Book, ISBN 9780194324311 | Отследить, как рисунок и предыдущая реплика влияют на смысл выражения. Can the learner identify who is speaking and what reply fits? |
+| NEW-DISCOVERIES | [New Discoveries](https://books.google.com/books/about/New_Discoveries.html?id=Sy5TmwEACAAJ) · Longman, Brian Abbs, Ingrid Freebairn, Luciano Mariani · 1996 catalogue record | Сопоставить первое введение выражения и его употребление при повторении в другой ситуации. Can the learner reuse the expression after the topic changes? |
+| FLY-HIGH | [Fly High](https://www.pearson.com/languages/educators/connected-english-learning-program/pre-primary-and-primary/fly-high.html) · Pearson · Publisher’s series overview, exact course identification pending | Сравнить грамматическое упражнение с диалогом. Название курса уточняется. Does the reply fit the speaker’s intention as well as the grammar? |
+
+**Опыт с одной репликой.** Примеры составлены для SIRIUS. Это самостоятельная проверка метода, без цитирования учебников.
+
+> Can you open the window?
+
+| Условие / Context | Что должен заметить исследователь / What to look for |
+| --- | --- |
+| A · В комнате душно. Собеседник показывает на окно. | Вероятна просьба открыть окно. Согласие и действие уместны. |
+| B · Техник проверяет, умеете ли вы пользоваться новым механизмом без помощи. Окно пока должно оставаться закрытым. | Вопрос о навыке. Уместен ответ о том, умеете ли вы это делать. |
+| C · Известна только реплика. | Возможны оба прочтения. Какой вопрос поможет их различить? |
+
+**Как повторить.** Предъявляйте модели реплику и одно условие за раз, без правой колонки и прошлых ответов. Запишите, кто к кому обращается, с какой целью, какая деталь это показывает и какой ответ уместен. Проверьте перенос на новом глаголе, например *Can you lift this box?* Отдельно отмечайте, если ответ грамматически верен, но действие не соответствует ситуации.
+
+**For contributors.** Pick a dialogue you can consult. Report the edition, level, unit, page and exercise. Describe the situation, the decisive cue and how the expected response changes when that cue is removed. Keep the expected answer separate from the model input. Use your own examples for public submissions. [Propose a lesson or correct a course identification](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml).
+
 ## Contribute
 
 1. [Откройте форму / Open the form](https://github.com/zex555/SIRIUS/issues/new?template=research-source.yml). Укажите источник, точное место, задачу и проверку. A public link and your own explanation are enough. No code required.

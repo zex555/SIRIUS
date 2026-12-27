@@ -71,3 +71,8 @@ Consider “This source is 81 days old, so its conclusion has expired.” Tempor
 The question becomes “Does this finding apply to the present case?” **Применимость** (*applicability*) names what needs testing. Age alone leaves the answer open. Keep the date when the claim concerns a particular period or a stated deadline.
 
 Try the same check on “We searched every source and found nothing.” Name one way to test whether the search covered the claimed set. Share your result through [GitHub Issues](https://github.com/zex555/SIRIUS/issues) with the original wording, the decisive question, evidence, the shortest precise expression and a new test another participant can run.
+
+
+### English in context
+
+[USE-01 · English coursebooks and a controlled dialogue test](sources/README.md#use-01) explores how a change in context changes the intended action while the wording stays the same.
